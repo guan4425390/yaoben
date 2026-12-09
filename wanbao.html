@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="zh-CN" data-canvas-width="390" data-canvas-height="844"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>药本晚报 2026-12-08 周二</title><style>
+<title>药本晚报 2026-12-09 周三</title><style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
   --canvas:#060913;--world:#0D1430;--world2:#141C42;
@@ -135,6 +135,34 @@ button.btn{width:100%;font-family:inherit;cursor:pointer;line-height:1.2;-webkit
 .chip.cd{color:var(--warn);background:rgba(255,180,84,.12);font-weight:700}
 .mats{display:flex;flex-wrap:wrap;gap:6px}
 .mat{font-size:11px;color:var(--soft);background:rgba(255,255,255,.05);border-radius:8px;padding:3px 9px}
+.job-card{border:1px solid var(--line);border-radius:15px;padding:13px 14px;margin-bottom:10px;
+  background:var(--card2);transition:border-color .2s,transform .15s}
+.job-card:last-child{margin-bottom:0}
+.job-card:active{transform:scale(.99)}
+.job-row1{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:5px}
+.job-company{font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.4}
+.job-stars{font-size:11px;color:var(--warn);white-space:nowrap;letter-spacing:.5px;text-shadow:0 0 8px rgba(255,180,84,.5)}
+.job-pos{font-size:14px;font-weight:700;color:var(--accent-hi);line-height:1.45;margin-bottom:9px}
+.job-meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.job-chip{font-size:10.5px;color:var(--soft);background:rgba(255,255,255,.05);
+  border:1px solid var(--line);border-radius:8px;padding:2px 8px}
+.job-foot{display:flex;justify-content:space-between;align-items:center;gap:9px}
+.job-dl{font-size:11px;font-weight:700;white-space:nowrap}
+.job-dl.urgent{color:var(--danger)}
+.job-dl.near{color:var(--warn)}
+.job-dl.relax{color:var(--ok)}
+.job-dl.unknown{color:var(--faint)}
+.job-apply{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:12px;font-weight:800;
+  color:#04121f;background:linear-gradient(135deg,var(--accent-hi),var(--accent));
+  border-radius:10px;padding:8px 14px;white-space:nowrap;
+  box-shadow:0 4px 14px rgba(62,198,255,.3),inset 0 1px 0 rgba(255,255,255,.5)}
+.job-apply:active{transform:scale(.95)}
+.job-apply svg{width:13px;height:13px}
+.job-more{margin-top:11px;text-align:center}
+.job-more a{font-size:12px;font-weight:700;color:var(--accent-hi);text-decoration:none;
+  border:1px solid rgba(62,198,255,.4);border-radius:10px;padding:8px 12px;display:inline-block}
+.job-more a:active{transform:scale(.96)}
+.job-hint{font-size:11.5px;color:var(--faint);margin-top:9px;line-height:1.5}
 .rest{text-align:center;padding:26px 12px}
 .rest .moon{width:54px;height:54px;color:var(--accent-hi);margin:0 auto 14px;filter:drop-shadow(0 0 14px rgba(62,198,255,.5))}
 .rest .t{font-size:17px;font-weight:800;margin-bottom:9px}
@@ -142,16 +170,16 @@ button.btn{width:100%;font-family:inherit;cursor:pointer;line-height:1.2;-webkit
 .footer{text-align:center;margin-top:28px}
 @media (prefers-reduced-motion:reduce){.particle,.ring.r2,.ring.r3,.status-dot{animation:none!important}}
 </style></head><body><div class="bg-fx"><div class="bg-grad"></div><span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span><span class="particle" style="left:11%;bottom:0%;animation-delay:0s;animation-duration:7s;width:2px;height:2px"></span><span class="particle" style="left:48%;bottom:13%;animation-delay:0.7s;animation-duration:8s;width:3px;height:3px"></span><span class="particle" style="left:85%;bottom:26%;animation-delay:1.4s;animation-duration:9s;width:4px;height:4px"></span><span class="particle" style="left:22%;bottom:39%;animation-delay:2.0999999999999996s;animation-duration:10s;width:2px;height:2px"></span><span class="particle" style="left:59%;bottom:52%;animation-delay:2.8s;animation-duration:11s;width:3px;height:3px"></span><span class="particle" style="left:96%;bottom:65%;animation-delay:3.5s;animation-duration:7s;width:4px;height:4px"></span><span class="particle" style="left:33%;bottom:78%;animation-delay:4.199999999999999s;animation-duration:8s;width:2px;height:2px"></span><span class="particle" style="left:70%;bottom:11%;animation-delay:4.8999999999999995s;animation-duration:9s;width:3px;height:3px"></span><span class="particle" style="left:7%;bottom:24%;animation-delay:5.6s;animation-duration:10s;width:4px;height:4px"></span><span class="particle" style="left:44%;bottom:37%;animation-delay:6.3s;animation-duration:11s;width:2px;height:2px"></span><span class="particle" style="left:81%;bottom:50%;animation-delay:7s;animation-duration:7s;width:3px;height:3px"></span><span class="particle" style="left:18%;bottom:63%;animation-delay:7.699999999999999s;animation-duration:8s;width:4px;height:4px"></span><span class="particle" style="left:55%;bottom:76%;animation-delay:8.399999999999999s;animation-duration:9s;width:2px;height:2px"></span><span class="particle" style="left:92%;bottom:9%;animation-delay:0.09999999999999964s;animation-duration:10s;width:3px;height:3px"></span><span class="particle" style="left:29%;bottom:22%;animation-delay:0.7999999999999989s;animation-duration:11s;width:4px;height:4px"></span><span class="particle" style="left:66%;bottom:35%;animation-delay:1.5s;animation-duration:7s;width:2px;height:2px"></span></div><div class="phone"><header class="hero">
-    <div class="status-row"><span>2026-12-08</span></div>
+    <div class="status-row"><span>2026-12-09</span></div>
     <div class="hero-art">
     <img class="gojo-img" src="gojo_satoru.jpg" alt="五条悟" width="358" height="188">
   </div>
     <h1 class="title">药本晚报</h1>
     <div class="stat-grid">
       <div class="stat"><b>253</b><span>应到</span></div>
-      <div class="stat hl"><b>227</b><span>实到</span></div>
-      <div class="stat danger"><b>14</b><span>未出勤</span></div>
-      <div class="stat"><b>12</b><span>已批假</span></div>
+      <div class="stat hl"><b>170</b><span>实到</span></div>
+      <div class="stat danger"><b>6</b><span>未出勤</span></div>
+      <div class="stat"><b>13</b><span>已批假</span></div>
     </div>
     <div class="quick-actions">
     <a class="btn btn-primary" href="https://guan4425390.github.io/yaoben/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>主页</a>
@@ -163,77 +191,55 @@ button.btn{width:100%;font-family:inherit;cursor:pointer;line-height:1.2;-webkit
   <div class="section">
     <div class="sec-head"><span class="mark"></span><h2>今日要点 · 综合分析</h2></div>
     <div class="panel">
-      <div class="overall">整体出勤率 <b>89.7%</b>（227/253，按今日有课的 4 个班计算）</div>
-      <ul class="brief-list"><li>今晚四个班均有课，整体出勤率89.7%，低于90%预警线；其中02班93.8%、04班93.8%、06班92.1%，05班仅79.0%、明显偏低，需重点关注。</li><li>05班今晚8人未签到，是拉低整体出勤的主要原因，请05班班委协助逐一联系核实，提醒相关同学按要求完成签到，避免连续缺勤。</li><li>需通报14人，均为全天未签到且无当日有效请假：02班吴文杰、黄伟杰；05班胡睿、王子竣、陈欣彤、杨丽颖、曾雯洁、廖奕佳、彭佳耿、廖文杰；06班廖文广、潘丽婷、陈建栋、张梓华，请相关同学主动说明情况。</li><li>当晚已批假12人，均为审批通过且当天未签到：02班关丽姿、高文睿，04班孔莹莹、杜思瑜、黄伟坤、冯锐祺，05班陈沛欣、余浩然、刘佳盈、江净、李绿茵，06班林傲雪；其中关丽姿、杜思瑜、陈沛欣、江净为超过当天时限后提交，已按逾期扣分。</li><li>明日（12月9日）06班何其臻病假1人；其余同学如有请假需求，请提前在1天请假表单提交，避免逾期。</li><li>临近截止提醒：首届“肇医印记”校园文创设计大赛12月14日23:59截止，还剩6天，参赛材料含报名表、设计说明、作品图、源文件、签字版原创承诺书，统一发送至zqmcy@163.com。</li><li>服务器维护提醒：每日22:00至次日7:00学校网站与教务系统暂停访问，请避开该时段进行教学评价、信息查询等操作。</li></ul>
+      <div class="overall">整体出勤率 <b>89.9%</b>（170/189，按今日有课的 3 个班计算）；02班 今日无课，不通报</div>
+      <ul class="brief-list"><li>本版为12月9日上午10:32时点数据，02班当前0签到、按无签到安排处理；若其课程在下午或晚上，以晚间22:00定时版为准，出勤率为进行中口径。</li><li>今日有课的04、05、06班整体出勤率89.9%（170/189）。</li><li>06班出勤率85.7%，为唯一低于90%的班级（橙色预警），周乐平未签到且无当日有效请假，是当前重点。</li><li>04班4人未出勤（李舒华、燕浩明、唐金梅、覃海欣），均无当日有效请假，为通报人数最多的班级。</li><li>05班刘洁未签到且无有效请假；另有陈俞晓、徐永扬、赵紫洋、杨丽颖、陈冬妮5人病假已批准。</li><li>全天共13人病假获批（05班5人、06班8人）；徐翊芹事假虽获批，但当天有实际签到，按出席计。</li><li>02班高文睿因连续病假今日申请被不审批，该班当前无课未列入通报，建议跟进其到课与健康情况。</li><li>临近事项：电影周展映、学生作品采集均于12月10日截止，2027年度居民医保集中缴费与参保摸查同步进行，请及时办理。</li><li>实习岗位推荐今日更新6条在招实习岗（严格实习口径、广东优先），可直接投递。</li></ul>
     </div>
   </div>
   <div class="section"><div class="sec-head"><span class="mark"></span><h2>各班出勤概况</h2></div><div class="panel class-card">
-      <div class="class-top"><span class="class-name">药学02班</span><span class="badge ok">出勤率 93.8%</span></div>
-      <div class="bar"><i class="" style="width:93.8%"></i></div>
-      <div class="class-nums"><span>应到<b>64</b></span><span>实到<b>60</b></span><span class="danger">未出勤<b>2</b></span></div>
-    </div><div class="panel class-card">
+        <div class="class-top"><span class="class-name">药学02班</span><span class="badge nc">今日无课</span></div>
+        <div class="class-nums"><span>名册<b>64</b></span><span>签到<b>0</b></span><span>无请假</span></div>
+      </div><div class="panel class-card">
       <div class="class-top"><span class="class-name">药学04班</span><span class="badge ok">出勤率 93.8%</span></div>
       <div class="bar"><i class="" style="width:93.8%"></i></div>
-      <div class="class-nums"><span>应到<b>64</b></span><span>实到<b>60</b></span><span class="danger">未出勤<b>0</b></span></div>
+      <div class="class-nums"><span>应到<b>64</b></span><span>实到<b>60</b></span><span class="danger">未出勤<b>4</b></span></div>
     </div><div class="panel class-card">
-      <div class="class-top"><span class="class-name">药学05班</span><span class="badge low">出勤率 79%</span></div>
-      <div class="bar"><i class="low" style="width:79%"></i></div>
-      <div class="class-nums"><span>应到<b>62</b></span><span>实到<b>49</b></span><span class="danger">未出勤<b>8</b></span></div>
+      <div class="class-top"><span class="class-name">药学05班</span><span class="badge ok">出勤率 90.3%</span></div>
+      <div class="bar"><i class="" style="width:90.3%"></i></div>
+      <div class="class-nums"><span>应到<b>62</b></span><span>实到<b>56</b></span><span class="danger">未出勤<b>1</b></span></div>
     </div><div class="panel class-card">
-      <div class="class-top"><span class="class-name">药学06班</span><span class="badge ok">出勤率 92.1%</span></div>
-      <div class="bar"><i class="" style="width:92.1%"></i></div>
-      <div class="class-nums"><span>应到<b>63</b></span><span>实到<b>58</b></span><span class="danger">未出勤<b>4</b></span></div>
+      <div class="class-top"><span class="class-name">药学06班</span><span class="badge low">出勤率 85.7%</span></div>
+      <div class="bar"><i class="low" style="width:85.7%"></i></div>
+      <div class="class-nums"><span>应到<b>63</b></span><span>实到<b>54</b></span><span class="danger">未出勤<b>1</b></span></div>
     </div></div>
   <div class="section">
     <div class="sec-head"><span class="mark"></span><h2>今日未出勤 · 已剔除批假</h2></div>
     <div class="panel">
-      <div class="cls-label">药学02班 · 2 人</div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">吴文杰</span><span class="abs-tag">全天未签到</span></div>
+      <div class="cls-label">药学04班 · 4 人</div><div class="absent-item">
+        <div class="abs-head"><span class="abs-name">李舒华</span><span class="abs-tag">全天未签到</span></div>
       </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">黄伟杰</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="cls-label">药学05班 · 8 人</div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">胡睿</span><span class="abs-tag">全天未签到</span></div>
+        <div class="abs-head"><span class="abs-name">燕浩明</span><span class="abs-tag">全天未签到</span></div>
       </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">王子竣</span><span class="abs-tag">全天未签到</span></div>
+        <div class="abs-head"><span class="abs-name">唐金梅</span><span class="abs-tag">全天未签到</span></div>
       </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">陈欣彤</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">杨丽颖</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">曾雯洁</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">廖奕佳</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">彭佳耿</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">廖文杰</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="cls-label">药学06班 · 4 人</div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">廖文广</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">潘丽婷</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">陈建栋</span><span class="abs-tag">全天未签到</span></div>
-      </div><div class="absent-item">
-        <div class="abs-head"><span class="abs-name">张梓华</span><span class="abs-tag">全天未签到</span></div>
+        <div class="abs-head"><span class="abs-name">覃海欣</span><span class="abs-tag">全天未签到</span></div>
+      </div><div class="cls-label">药学05班 · 1 人</div><div class="absent-item">
+        <div class="abs-head"><span class="abs-name">刘洁</span><span class="abs-tag">全天未签到</span></div>
+      </div><div class="cls-label">药学06班 · 1 人</div><div class="absent-item">
+        <div class="abs-head"><span class="abs-name">周乐平</span><span class="abs-tag">全天未签到</span></div>
       </div>
-      <div class="cls-label" style="margin-top:16px">以下为已批假，不计入通报</div><div class="cls-label">药学02班 · 2 人</div>
-      <div class="name-tags"><span class="ntag leave">关丽姿<i>病假</i></span><span class="ntag leave">高文睿<i>病假</i></span></div><div class="cls-label">药学04班 · 4 人</div>
-      <div class="name-tags"><span class="ntag leave">孔莹莹<i>事假</i></span><span class="ntag leave">杜思瑜<i>病假</i></span><span class="ntag leave">黄伟坤<i>病假</i></span><span class="ntag leave">冯锐祺<i>病假</i></span></div><div class="cls-label">药学05班 · 5 人</div>
-      <div class="name-tags"><span class="ntag leave">陈沛欣<i>病假</i></span><span class="ntag leave">余浩然<i>病假</i></span><span class="ntag leave">刘佳盈<i>病假</i></span><span class="ntag leave">江净<i>病假</i></span><span class="ntag leave">李绿茵<i>病假</i></span></div><div class="cls-label">药学06班 · 1 人</div>
-      <div class="name-tags"><span class="ntag leave">林傲雪<i>病假</i></span></div>
+      <div class="cls-label" style="margin-top:16px">以下为已批假，不计入通报</div><div class="cls-label">药学05班 · 5 人</div>
+      <div class="name-tags"><span class="ntag leave">陈俞晓<i>病假</i></span><span class="ntag leave">徐永扬<i>病假</i></span><span class="ntag leave">赵紫洋<i>病假</i></span><span class="ntag leave">杨丽颖<i>病假</i></span><span class="ntag leave">陈冬妮<i>病假</i></span></div><div class="cls-label">药学06班 · 8 人</div>
+      <div class="name-tags"><span class="ntag leave">廖文广<i>病假</i></span><span class="ntag leave">徐佳绮<i>病假</i></span><span class="ntag leave">杨蕊<i>病假</i></span><span class="ntag leave">韦梓祥<i>病假</i></span><span class="ntag leave">何其臻<i>病假</i></span><span class="ntag leave">周思仪<i>病假</i></span><span class="ntag leave">杨智翔<i>病假</i></span><span class="ntag leave">马棉颖<i>病假</i></span></div>
     </div>
   </div>
-  <div class="section"><div class="sec-head"><span class="mark"></span><h2>明日请假 · 2026-12-09</h2></div><div class="panel">
-    <div class="cls-label">06班 · 1 人</div>
-    <div class="name-tags"><span class="ntag leave">何其臻<i>病假</i></span></div>
-  </div></div>
+  <div class="section"><div class="sec-head"><span class="mark"></span><h2>明日请假 · 2026-12-10</h2></div><div class="panel"><div class="empty">明日暂无已报备请假</div></div></div>
   
   <div class="section"><div class="sec-head"><span class="mark"></span><h2>近期信息提要</h2></div><div class="panel">
     <div class="notice">
       <div class="nt">肇庆医学院首届“肇医印记”校园文创设计大赛</div>
       <div class="nb">首届“肇医印记”校园文创设计大赛启动，请积极参赛。请于12月14日前将参赛作品发送至 zqmcyxy@163.com，文件命名：校园文创设计大赛+赛道类别+作品名称+姓名/团队+学院+联系电话。材料含报名表、设计说明、作品图、源文件、签字版原创承诺书，相关附件到创新创业学院公众号查看。</div>
       <div class="nmeta">
-        <span class="chip dl">截止：2026-12-14 23:59</span><span class="chip cd">还剩 6 天</span>
+        <span class="chip dl">截止：2026-12-14 23:59</span><span class="chip cd">还剩 5 天</span>
         <span class="chip to">提交至：zqmcyxy@163.com</span>
       </div>
       <div class="mats"><span class="mat">报名表</span><span class="mat">设计说明</span><span class="mat">作品图</span><span class="mat">源文件</span><span class="mat">签字版原创承诺书</span></div>
@@ -246,7 +252,71 @@ button.btn{width:100%;font-family:inherit;cursor:pointer;line-height:1.2;-webkit
         
       </div>
       
+    </div>
+    <div class="notice">
+      <div class="nt">2027年度居民医保集中缴费暨参保情况摸查</div>
+      <div class="nb">2027年度居民医保进入集中缴费期，肇庆医保局提醒尽快办理（海报提示距集中缴费截止约24天，具体以粤医保显示为准）。同时学校开展参保情况摸查，请尚未扫码的同学尽快完成填写，时长不超过一分钟。村集资参保查不到记录的，可在粤医保小程序走「个人参保证明打印—提交打印申请—单据打印查询—预览保存图片」查询。</div>
+      <div class="nmeta">
+        <span class="chip cd">集中缴费截止日期为根据海报倒计时推算，以粤医保实际显示为准</span>
+        <span class="chip to">提交至：粤医保小程序 / 参保摸查二维码</span>
+      </div>
+      <div class="mats"><span class="mat">居民医保集中缴费（粤医保小程序）</span><span class="mat">参保情况摸查扫码填写</span></div>
+    </div>
+    <div class="notice">
+      <div class="nt">粤港澳大湾区大学生电影周校园公益展映</div>
+      <div class="nb">12月8日至10日每日19:30—21:30在新区校区大礼堂公益展映，影片为《731》《飞驰人生3》《长安的荔枝》。鼎湖校区师生统一安排校车接送、每日名额上限100人，可按问卷报名；未报名同学也可直接到场参加，请提前入场。</div>
+      <div class="nmeta">
+        <span class="chip dl">截止：2026-12-10 21:30</span><span class="chip cd">还剩 1 天</span>
+        <span class="chip to">提交至：新区校区大礼堂（报名问卷）</span>
+      </div>
+      <div class="mats"><span class="mat">展映报名问卷</span></div>
+    </div>
+    <div class="notice">
+      <div class="nt">本科学生创作/表演代表性作品采集</div>
+      <div class="nb">现重新开通在线采集表，请本科班同学继续填写创作或表演的代表性作品（获奖）情况，截止12月10日。多人参与的获奖作品，允许每位成员各填一条记录，请未填的同学尽快补上。</div>
+      <div class="nmeta">
+        <span class="chip dl">截止：2026-12-10 23:59</span><span class="chip cd">还剩 1 天</span>
+        <span class="chip to">提交至：金山文档在线采集表</span>
+      </div>
+      <div class="mats"><span class="mat">代表性作品（获奖）信息</span></div>
     </div></div></div>
+  <div class="section">
+      <div class="sec-head"><span class="mark"></span><h2>实习岗位推荐 · 每日更新</h2></div>
+      <div class="panel"><div class="job-card">
+        <div class="job-row1"><span class="job-company">广东天普生化医药股份有限公司</span><span class="job-stars">★★☆☆☆</span></div>
+        <div class="job-pos">QC实习生（国有企业）</div>
+        <div class="job-meta"><span class="job-chip">广州</span><span class="job-chip">本科及以上</span><span class="job-chip">实习</span><span class="job-chip">国企</span><span class="job-chip">本科起</span><span class="job-chip">可转正</span></div>
+        <div class="job-foot"><span class="job-dl near">剩 30 天 · 2027-01-08</span><a class="job-apply" href="https://www.shixiseng.com/intern/inn_acrw7caj13vb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>投递</a></div>
+      </div><div class="job-card">
+        <div class="job-row1"><span class="job-company">广东天普生化医药股份有限公司</span><span class="job-stars">★☆☆☆☆</span></div>
+        <div class="job-pos">生产部实习生（国有企业）</div>
+        <div class="job-meta"><span class="job-chip">广州</span><span class="job-chip">大专及以上</span><span class="job-chip">实习</span><span class="job-chip">国企</span><span class="job-chip">大专可投</span></div>
+        <div class="job-foot"><span class="job-dl near">剩 30 天 · 2027-01-08</span><a class="job-apply" href="http://www.deizao.cn/index/index/shixixq/jobid/287701"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>投递</a></div>
+      </div><div class="job-card">
+        <div class="job-row1"><span class="job-company">广州来恩生物医药有限公司</span><span class="job-stars">★☆☆☆☆</span></div>
+        <div class="job-pos">QC实习生</div>
+        <div class="job-meta"><span class="job-chip">广州</span><span class="job-chip">大专及以上</span><span class="job-chip">实习</span><span class="job-chip">大专可投</span></div>
+        <div class="job-foot"><span class="job-dl relax">剩 54 天 · 2027-02-01</span><a class="job-apply" href="https://www.liepin.com/lptjob/68723609/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>投递</a></div>
+      </div><div class="job-card">
+        <div class="job-row1"><span class="job-company">广州白云山光华制药股份有限公司</span><span class="job-stars">★☆☆☆☆</span></div>
+        <div class="job-pos">质量检测员实习生（QC 辅助）</div>
+        <div class="job-meta"><span class="job-chip">广州</span><span class="job-chip">大专及以上在读</span><span class="job-chip">实习</span><span class="job-chip">大专可投</span></div>
+        <div class="job-foot"><span class="job-dl relax">剩 81 天 · 2027-02-28</span><a class="job-apply" href="https://www.gzthrc.com/job3177726942.shtml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>投递</a></div>
+      </div><div class="job-card">
+        <div class="job-row1"><span class="job-company">国药控股广州有限公司</span><span class="job-stars">★★★★★</span></div>
+        <div class="job-pos">药房专员（2027届校招/实习生，广东多地含肇庆）</div>
+        <div class="job-meta"><span class="job-chip">广州/肇庆/深圳/佛山等广东多地</span><span class="job-chip">大专及以上</span><span class="job-chip">大专可投</span><span class="job-chip">实习可转正</span></div>
+        <div class="job-foot"><span class="job-dl relax">剩 83 天 · 2027-03-02</span><a class="job-apply" href="https://mp.weixin.qq.com/s?__biz=MzI4OTUyMzg3OQ==&amp;mid=2247649834&amp;idx=8&amp;sn=3299f3589efae62233281042940b806c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>投递</a></div>
+      </div><div class="job-card">
+        <div class="job-row1"><span class="job-company">康哲药业</span><span class="job-stars">★☆☆☆☆</span></div>
+        <div class="job-pos">实习代表（心肾代谢及消化业务，招 565 人）</div>
+        <div class="job-meta"><span class="job-chip">全国多地</span><span class="job-chip">本科及以上</span><span class="job-chip">实习</span><span class="job-chip">招人多</span><span class="job-chip">本科起</span></div>
+        <div class="job-foot"><span class="job-dl relax">剩 142 天 · 2027-04-30</span><a class="job-apply" href="https://cmshr.zhiye.com/Campus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>投递</a></div>
+      </div>
+        <div class="job-more"><a href="https://yaoxueyuan-jobs.pages.dev">查看完整岗位库</a></div>
+        <div class="job-hint">广东在招实习 27 条（另有非广东 8 条未列入推荐），数据更新于 2026-12-05</div>
+      </div>
+    </div>
   <div class="footer"><div class="quick-actions">
     <a class="btn btn-primary" href="https://guan4425390.github.io/yaoben/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>主页</a>
     <a class="btn btn-ghost" href="https://f.kdocs.cn/ksform/w/write/oqbbmiK5/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg>1天请假</a>
